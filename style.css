@@ -1,74 +1,44 @@
 body {
-    font-family: Arial, sans-serif;
-    margin: 0;
-    background: #f4f4f4;
-    color: #333;
+  max-width: 45rem;
+  margin: 0 auto;
+  padding: clamp(2rem, 7vw, 5rem) 5vw;
+  color: #242b2d;
+  background: #fff;
+  font: 1.125rem/1.58 Georgia, 'Times New Roman', serif;
 }
-
-header,
-nav,
-footer {
-    background: #002b36;
-    color: #fff;
-    padding: 1em;
-    text-align: center;
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  padding-bottom: 1.6rem;
+  border-bottom: 1px solid #cbd6d6;
 }
-
-nav a {
-    margin: 0 1em;
-    color: #93a1a1;
-    text-decoration: none;
+h1, h2 { color: #073e45; font-weight: normal; line-height: 1.15; }
+h1 { font-size: clamp(2rem, 5vw, 2.75rem); margin: 0 0 .55rem; }
+h2 { font-size: 1.55rem; margin: 1.8rem 0 .5rem; }
+p { margin: .65rem 0; }
+header p, address, footer {
+  font: normal .94rem/1.55 Arial, sans-serif;
+  color: #435357;
 }
-
-nav a:hover {
-    text-decoration: underline;
+header p { margin: 0; }
+address { display: flex; flex-wrap: wrap; gap: .25rem 1.1rem; margin-top: .75rem; }
+a { color: #00626a; text-underline-offset: .18em; text-decoration-thickness: 1px; }
+a:hover, a:focus-visible { color: #863e1a; }
+.portrait {
+  width: 8.5rem;
+  height: 8.5rem;
+  object-fit: cover;
+  flex: none;
+  border-radius: 50%;
 }
-
-main {
-    padding: 2em;
-    max-width: 800px;
-    margin: auto;
-    background: #fff;
-}
-
-section {
-    margin-bottom: 2em;
-}
-
-footer {
-    font-size: 0.9em;
-}
-
-.about-content {
-    display: flex;
-    align-items: flex-start;
-    gap: 1.5em;
-}
-
-.profile-photo {
-    width: 160px;
-    height: 160px;
-    object-fit: cover;
-    object-position: center center;
-    border-radius: 50%;
-    flex-shrink: 0;
-}
-
-.advisor-line {
-    margin-top: 0.8em;
-    font-size: 0.95em;
-    color: #555;
-}
-
-@media (max-width: 600px) {
-    .about-content {
-        flex-direction: column;
-        align-items: center;
-        text-align: center;
-    }
-
-    .profile-photo {
-        width: 150px;
-        height: 150px;
-    }
+main { margin-top: 1.6rem; }
+ul { padding-left: 1.25rem; margin: .6rem 0; }
+li { margin-bottom: .2rem; }
+footer { border-top: 1px solid #cbd6d6; margin-top: 2rem; padding-top: 1rem; font-size: .8rem; }
+@media (max-width: 34rem) {
+  header { flex-direction: column-reverse; align-items: flex-start; }
+  .portrait { width: 5rem; height: 5rem; }
+  body { font-size: 1.0625rem; }
 }
